@@ -26,12 +26,12 @@ cold-chain-system/
 ├── module01.cpp       # Authentication & User Management (users.txt)
 ├── module02.cpp       # Batch Code Cleaner, Validator & Decoder
 ├── module03.cpp       # Inventory Management (Add / Edit / Delete, inventory.txt)
-├── module04.cpp       # [Add Module 04 title]
+├── module04.cpp       # Smart Search
 ├── module05.cpp       # Fridge & Vaccine Operations (F1–F6, V01–V05)
-├── module06.cpp       # [Add Module 06 title]
+├── module06.cpp       # Expiry and stock health
 ├── module07.cpp       # BHU / Distribution & Fridge Mapping
 ├── module08.cpp       # Monthly Processing (YYMM duplicate-run protection)
-├── module09.cpp       # [Add Module 09 title]
+├── module09.cpp       # Cold box packing
 ├── module10.cpp       # Monthly Reporting / Expiry Tracking (YYMM)
 ├── module11.cpp       # Audit Log & Undo System
-└── module12.cpp       # [Add Module 12 title]
+└── module12.cpp       # Reports and Rankings
